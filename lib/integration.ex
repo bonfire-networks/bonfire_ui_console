@@ -3,9 +3,7 @@ defmodule Bonfire.UI.Console do
 
   use Bonfire.Common.Config
   use Bonfire.Common.Localise
-  import Untangle
   import Bonfire.Common.Modularity.DeclareHelpers
-  alias Bonfire.Common.Utils
 
   declare_extension(
     l("Console"),
