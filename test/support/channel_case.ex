@@ -17,8 +17,6 @@ defmodule Bonfire.UI.Console.ChannelCase do
 
   use ExUnit.CaseTemplate
 
-  import Bonfire.UI.Console
-
   using do
     quote do
       # Import conveniences for testing with channels

@@ -15,7 +15,6 @@ defmodule Bonfire.UI.Console.DataCase do
   """
 
   use ExUnit.CaseTemplate
-  import Bonfire.UI.Console
 
   using do
     quote do
